@@ -1,0 +1,9 @@
+package com.app.exception;
+
+public enum ErrorType {
+    RESOURCE_NOT_FOUND_ERROR,
+    VALIDATION_ERROR,
+    CONSTRAINT_VIOLATION_ERROR,
+    CONFLICTS_ERROR,
+    INTERNAL_SERVER_ERROR
+}
